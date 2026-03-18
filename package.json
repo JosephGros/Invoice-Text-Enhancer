@@ -12,7 +12,7 @@
     "link-local": "npm link"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.3.2",
+    "@inquirer/prompts": "^5.5.0",
     "dotenv": "^16.4.5",
     "openai": "^5.12.2",
     "ora": "^5.4.1"
