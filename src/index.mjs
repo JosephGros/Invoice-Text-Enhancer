@@ -10,7 +10,8 @@ import dotenv from 'dotenv';
 import OpenAI from 'openai';
 import { select, input, confirm } from '@inquirer/prompts';
 
-dotenv.config();
+const scriptDir = path.dirname(new URL(import.meta.url).pathname);
+dotenv.config({ path: path.join(scriptDir, '..', '.env') });
 
 const MODEL = process.env.OPENAI_MODEL || 'gpt-5-mini';
 
