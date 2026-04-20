@@ -1,20 +1,19 @@
 {
   "name": "invoice-helper",
   "version": "1.0.0",
-  "description": "CLI tool for turning daily work notes into polished invoice text",
-  "type": "module",
-  "bin": {
-    "invoice-text": "./src/index.mjs"
-  },
+  "description": "Modern full-stack invoice text enhancement tool",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
   "scripts": {
-    "start": "node ./src/index.mjs",
-    "dev": "node ./src/index.mjs",
-    "link-local": "npm link"
+    "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "start": "npm start -w backend",
+    "install-all": "npm install && npm install -w backend && npm install -w frontend"
   },
-  "dependencies": {
-    "@inquirer/prompts": "^5.5.0",
-    "dotenv": "^16.4.5",
-    "openai": "^5.12.2",
-    "ora": "^5.4.1"
+  "devDependencies": {
+    "concurrently": "^8.2.2"
   }
 }

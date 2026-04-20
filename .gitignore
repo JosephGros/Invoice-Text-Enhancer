@@ -41,6 +41,12 @@ build/Release
 node_modules/
 jspm_packages/
 
+# This project specific
+backend/node_modules
+frontend/node_modules
+backend/dist
+frontend/dist
+
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
